@@ -80,13 +80,8 @@ body {
 }
 
 .btn-write:hover{
-  background-color: #ffffff;
-  color: #3DADFF;
-  height: 30px;
-  padding: 0 10px;
-  border: 1px solid #3DADFF;
-  border-radius: 2px;
-  cursor: pointer;
+  background-color: #3189c8;
+  border: 1px solid #3189c8;
 }
 
 /* 검색창 */
@@ -128,16 +123,23 @@ body {
 .col-author { width: 12%; }
 .col-date { width: 15%; }
 
+.post-title:hover{
+  text-decoration: underline;
+}
+
+
+/* body의 bold 글자 */
 .title-font {
   font-weight: bold;
   font-size: 25px;
   margin-top: 15px;
 }
 
+
+/* 로그인 */
 .login-box {
   max-width: 400px;
   margin: 80px auto;
-
 }
 
 .login-form {
@@ -164,9 +166,8 @@ body {
 }
 
 .btn-login:hover{
-  background-color: #ffffff;
-  color: #3DADFF;
-  border: 1px solid #3DADFF;
+  background-color: #3189c8;
+  border: 1px solid #3189c8;
 }
 
 .field-group {
@@ -199,4 +200,73 @@ body {
   border-radius: 6px;
   font-size: 16px;
   line-height: 24px;
+}
+
+/* 글쓰기 관련 */
+
+.write-wrap {
+  padding: 48px 0;
+}
+
+/* 세로로 쌓이는 폼 (시안의 분홍색 빗금 간격) */
+.write-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+
+/*field-group input 참고 */
+.field-group textarea {
+  width: 100%;
+  min-height: 360px;
+  padding: 16px;
+  border: 1px solid #C8CFD8;
+  border-radius: 6px;
+  font-size: 16px;
+  line-height: 1.5;
+  resize: vertical; /* 세로 조절 허용 */
+}
+
+/* 하단 버튼 오른쪽 정렬 */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.btn-cancel, .btn-write {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0 24px;
+  border-radius: 6px;
+  font-size: 14px;
+  border: 1px solid transparent;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* 취소 버튼 */
+.btn-cancel {
+  background-color: #ffffff;
+  color: #374151;
+  border-color: #d1d5db;
+}
+
+.btn-cancel:hover {
+  background-color: #d1d5db;
+}
+
+
+/* 등록(글쓰기 버튼 */
+.btn-write {
+  background-color: #3DADFF;
+  color: #ffffff;
+}
+
+.btn-write:hover {
+  background-color: #3494d8;
+  border-color: #3494d8;
 }

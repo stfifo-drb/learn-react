@@ -13,7 +13,7 @@ export default function App() {
     return (
       <tr key={post.id}>
         <td>{post.id}</td>
-        <td>{post.title}</td>
+        <td className="post-title">{post.title}</td>
         <td>{writer ? writer.name : post.id}</td>
         <td>{post.created_at}</td>
       </tr>

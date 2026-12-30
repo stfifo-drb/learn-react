@@ -1,5 +1,5 @@
 
-레이아웃 만들기
+## 레이아웃 만들기
 
 ```javascript
 import type { Metadata } from "next";
@@ -41,3 +41,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 - body 태그 안의 `{children}`: `page.tsx` 등의 내용이 들어올 자리
 - 아래의 UI as a tree와 관련됨
 - `src/app/login/page.tsx` : 주소는 `/login` 됨
+
+## 일반 태그 안에 style 속성 넣기
+- 일반 html처럼 넣지 말고 JS 객체 형태인 `{{ ... }}`로 전달해야 됨
+- +) camel case 형태로 작성해야 함: text-decoration → textDecoration
