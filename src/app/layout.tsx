@@ -30,7 +30,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <div className="header-inner">
             <nav className="nav">
               <a href="/">홈</a>
-              <a href="my">로그인</a>
+              <a href="login">로그인</a>
             </nav>
           </div>
         </header>

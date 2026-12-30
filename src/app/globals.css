@@ -12,13 +12,6 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
@@ -83,7 +76,7 @@ body {
   font-weight: 400;
   cursor: pointer;
   font-size: 12px;
-  font-weight: bold;
+  /* font-weight: bold; */
 }
 
 .btn-write:hover{
@@ -136,7 +129,74 @@ body {
 .col-date { width: 15%; }
 
 .title-font {
-  font-weight: 600;
-  font-size: 18px;
-  margin: 18px;
+  font-weight: bold;
+  font-size: 25px;
+  margin-top: 15px;
+}
+
+.login-box {
+  max-width: 400px;
+  margin: 80px auto;
+
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.btn-login {
+  width: 100%;
+  height: 48px;
+  padding: 0 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  background-color: #3DADFF;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.btn-login:hover{
+  background-color: #ffffff;
+  color: #3DADFF;
+  border: 1px solid #3DADFF;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.field-group label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  font: #1e1e1e;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.field-group input {
+  display: flex;
+  width: 100%;
+  height: 48px;
+  padding: 0 16px;
+  align-items: center;
+  align-self: stretch;
+
+  border: 1px solid #C8CFD8;
+  border-radius: 6px;
+  font-size: 16px;
+  line-height: 24px;
 }

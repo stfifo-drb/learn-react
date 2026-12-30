@@ -40,3 +40,4 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 
 - body 태그 안의 `{children}`: `page.tsx` 등의 내용이 들어올 자리
 - 아래의 UI as a tree와 관련됨
+- `src/app/login/page.tsx` : 주소는 `/login` 됨
