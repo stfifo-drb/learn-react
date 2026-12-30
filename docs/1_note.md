@@ -1,3 +1,7 @@
+
+레이아웃 만들기
+
+```javascript
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -23,7 +27,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <header className="header">
+            <div className>
+        </header>
+      {children}
+      </body>
     </html>
   );
 }
+```
+
+- body 태그 안의 `{children}`: `page.tsx` 등의 내용이 들어올 자리
+- 아래의 UI as a tree와 관련됨

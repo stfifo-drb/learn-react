@@ -18,12 +18,29 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+  // LayoutProps : receivable한 props의 타입을 자동으로 지정해줌 (cpp의 auto 비슷한듯)
+  // <"/"> : TS의 generic 문법, 어느 URL의 레이아웃인지 알려주는 옵션 
   return (
     <html
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <header className="header-bg">
+          <div className="header-inner">
+            <nav className="nav">
+              <a href="/">홈</a>
+              <a href="my">로그인</a>
+            </nav>
+          </div>
+        </header>
+        
+        <main className="container">{children}</main>
+        
+        <footer className=""></footer>
+        
+      </body>
     </html>
+    // body 태그 안의 {children}: `page.tsx` 등의 내용이 들어올 자리
   );
 }
